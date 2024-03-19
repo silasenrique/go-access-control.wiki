@@ -71,4 +71,8 @@
  - Recomendamos que seja realizado uma analise no método utilizado para realizar a chamado do endpoint, pode ser que houve a tentativa de realizar uma atualização, mas por falta de atenção foi colocado o método POST no lugar do método PUT.
  - Se o registro existente com esse `code` não estiver correto, você pode realizar a atualização do mesmo para fazer uma regularização dos dados.
  - Cadastre esse recurso com um `code` diferente.
-</details>
+
+## Houve uma tentativa de reutilizar um dado único
+**Detalhe:** Estrutura com dados inválidos<br>
+**Explicação:** A entidade que está sendo cadastrada não possui todos os dados corretos<br>
+**Como resolver:** Analisar os modelos de criação da entidade em questão e comparar se as regras especificadas lá estão corretamente aplicadas no modelo que está tentando ser cadastrado.
