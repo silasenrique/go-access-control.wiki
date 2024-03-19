@@ -16,7 +16,7 @@
  - Se o registro existente com esse `code` não estiver correto, você pode realizar a atualização do mesmo para fazer uma regularização dos dados.
  - Cadastre esse recurso com um `code` diferente.
 
-## Houve uma tentativa de reutilizar um dado único
+## Estrutura com dados inválidos
 **Detalhe:** Estrutura com dados inválidos<br>
 **Explicação:** A entidade que está sendo cadastrada não possui todos os dados corretos<br>
 **Como resolver:** Analisar os modelos de criação da entidade em questão e comparar se as regras especificadas lá estão corretamente aplicadas no modelo que está tentando ser cadastrado.
