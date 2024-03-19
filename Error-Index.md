@@ -20,3 +20,8 @@
 **Detalhe:** Estrutura com dados inválidos<br>
 **Explicação:** A entidade que está sendo cadastrada não possui todos os dados corretos<br>
 **Como resolver:** Analisar os modelos de criação da entidade em questão e comparar se as regras especificadas lá estão corretamente aplicadas no modelo que está tentando ser cadastrado.
+
+## Não foi possível realizar a validação da estrutura
+**Detalhe:** Não foi possível realizar a validação dos dados a serem cadastrados<br>
+**Explicação:** Houve um erro não previsto quando realizada a tentativa de validar os dados da estrutura<br>
+**Como resolver:** Será necessário criar uma issue para o time técnico realizar uma análise. No momento da criação da issue, recomendamos explicar detalhadamente o que foi realizado e enviar o conteúdo enviado na requisição, para facilitar o entendimento para os técnicos.
