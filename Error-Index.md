@@ -1,0 +1,2 @@
+### ValidationError
+O erro de validação é retornado quando existe falhas no momento de cadastrar uma nova entidade. Essas falhas podem ser relacionadas a dados que podem não ter sido informados, dados que foram informados com o tipo errado, dados que não atendem os requisitos de tamanho especificados para o campo.
