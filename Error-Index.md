@@ -1,6 +1,34 @@
-### Intenal
-**Explicação:** Erros internos são genéricos e normalmente são causados por falhas de lógica que acabam ocasionando problemas não previstos.<br>
-**Como resolver:** Será necessário criar uma issue para o time técnico realizar uma análise. No momento da criação da issue, recomendamos explicar detalhadamente o que foi realizado e enviar o conteúdo enviado na requisição, para facilitar o entendimento para os técnicos.
+# Erros de cadastro
 
-### ValidationError
-O erro de validação é retornado quando existe falhas no momento de cadastrar uma nova entidade. Essas falhas podem ser relacionadas a dados que podem não ter sido informados, dados que foram informados com o tipo errado, dados que não atendem os requisitos de tamanho especificados para o campo.
+### Não foi possível recuperar um recurso
+
+**Explicação:** Houve a tentativa de consultar um recurso no banco de dados, porém um erro desconhecido foi retornado.<br>
+**Como resolver:** Será necessário criar uma issue para o time técnico realizar uma análise. No momento da criação da issue, recomendamos explicar detalhadamente o que foi realizado e enviar o conteúdo enviado na requisição, para facilitar o entendimento para os técnicos.<br>
+<details>
+  <summary>Modelo para a criação da issue</summary>
+  
+  **Endpoint:** http://localhost:9959/company/create<br>
+  **Conteúdo enviado:**
+  ```json
+  {
+    "code": "dallqlw",
+    "name": "Cruzeiro do Sul",
+    "siteUrl": "https://www.youtube.com/live/MspA7YUeDnw?si=MGdYvLr08vpXk8PS"
+  }
+  ```
+  **Erro retornado:**
+  ```js
+  HTTP/1.1 400 Bad Request
+  Content-Type: application/problem+json
+  Date: Tue, 19 Mar 2024 22:44:43 GMT
+  Content-Length: 197
+  Connection: close
+
+  {
+    "type": "business",
+    "title": "Houve uma tentativa de reutilizar um dado único",
+    "detail": "O código informado já foi utilizado anteriormente",
+    "instance": "https://github.com/silasenrique/api-heper"
+  }
+  ```
+</details>
